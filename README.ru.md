@@ -24,6 +24,18 @@
 <br>
 <br>
 
+<a name="learning-sectors"></a>
+<img src="assets/ru/titles/learning.svg" alt="Секторы обучения" width="100%">
+
+<img src="assets/ru/learning-sectors.svg" alt="Телеметрия GitHub для C++ и алгоритмов, backend-разработки, Linux и компьютерных сетей" width="100%">
+
+<p><b>S1 · C++ и алгоритмы:</b> <a href="https://github.com/Doosi41/olymp">olymp</a> · <a href="https://github.com/Doosi41/prepare_to_intrview">prepare_to_intrview</a><br>
+<b>S2 · Backend-разработка:</b> <a href="https://github.com/Doosi41/hh_parser">hh_parser</a> · <a href="https://github.com/Doosi41/gb-ansar">gb-ansar</a> · <a href="https://github.com/Doosi41/ai_office">ai_office</a> · <a href="https://github.com/Doosi41/ansar_os">ansar_os</a> · <a href="https://github.com/Doosi41/lalafo-parser">lalafo-parser</a><br>
+<b>S3 · Linux и компьютерные сети:</b> <a href="https://github.com/Doosi41/network">network</a> · <a href="https://github.com/Doosi41/yozhik-os">yozhik-os</a> · <a href="https://github.com/Doosi41/kali_linux">kali_linux</a></p>
+
+<br>
+<br>
+
 <img src="assets/ru/titles/stack.svg" alt="Стек" width="100%">
 
 <img src="assets/ru/stack.svg" alt="Основной стек: C++, Python, Django, FastAPI. Ещё: aiogram, PostgreSQL, MongoDB, SQLite, Pydantic, Gemini, OpenAI API, OpenRouter, JavaScript, TypeScript, HTML, CSS, React Native, Expo, Git, GitHub, Vercel, DigitalOcean, Gunicorn, Actions" width="100%">

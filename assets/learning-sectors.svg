@@ -1,0 +1,60 @@
+<svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Learning sectors: C++ and algorithms, backend engineering, Linux and computer networks">
+  <defs>
+    <linearGradient id="sector-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161618" />
+      <stop offset="1" stop-color="#000000" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="358" rx="28" fill="url(#sector-bg)" stroke="#ffffff" stroke-opacity="0.12" />
+  <rect x="18" y="24" width="1164" height="91" rx="18" fill="#161618" stroke="#ffffff" stroke-opacity="0.10" />
+  <rect x="18" y="29" width="5" height="81" rx="2.5" fill="#ff9f0a" />
+  <rect x="18" y="29" width="5" height="15" rx="2.5" fill="#ffffff" opacity="0">
+    <animate attributeName="y" values="29;95;29" dur="3.4s" repeatCount="indefinite" />
+  </rect>
+  <text x="42" y="51" fill="#ff9f0a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">S1</text>
+  <text x="91" y="53" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" font-weight="700">C++ &amp; Algorithms</text>
+  <text x="91" y="81" fill="#a8a8ae" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">C++ · C++17 · STL · algorithms · clang++</text>
+  <path d="M 650 73 l 24 0 8 -12 12 24 11 -19 9 7 18 0 8 -7 12 14 9 -7 23 0 12 -20 12 31 11 -17 23 0" fill="none" stroke="#ff9f0a" stroke-width="2" stroke-opacity="0.68" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="400" stroke-dashoffset="0" />
+  <path d="M 650 73 l 24 0 8 -12 12 24 11 -19 9 7 18 0 8 -7 12 14 9 -7 23 0 12 -20 12 31 11 -17 23 0" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 400" stroke-dashoffset="400">
+    <ns0:animate attributeName="stroke-dashoffset" values="400;0;-400" dur="5s" repeatCount="indefinite" />
+  </path>
+  <circle cx="1034" cy="50" r="4" fill="#30d158">
+    <ns0:animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="1048" y="53" fill="#d6d6da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">CACHED  ·  115 commits / 30d</text>
+  <text x="1048" y="82" fill="#a8a8ae" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Last activity 08 Dec 2026</text>
+  <rect x="18" y="132" width="1164" height="91" rx="18" fill="#161618" stroke="#ffffff" stroke-opacity="0.10" />
+  <rect x="18" y="137" width="5" height="81" rx="2.5" fill="#ff375f" />
+  <rect x="18" y="137" width="5" height="15" rx="2.5" fill="#ffffff" opacity="0">
+    <animate attributeName="y" values="137;203;137" dur="3.8s" repeatCount="indefinite" />
+  </rect>
+  <text x="42" y="159" fill="#ff375f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">S2</text>
+  <text x="91" y="161" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" font-weight="700">Backend Engineering</text>
+  <text x="91" y="189" fill="#a8a8ae" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Python · Django · FastAPI · TypeScript · PostgreSQL</text>
+  <path d="M 650 181 l 24 0 8 -12 12 24 11 -19 9 7 18 0 8 -7 12 14 9 -7 23 0 12 -20 12 31 11 -17 23 0" fill="none" stroke="#ff375f" stroke-width="2" stroke-opacity="0.68" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="400" stroke-dashoffset="0" />
+  <path d="M 650 181 l 24 0 8 -12 12 24 11 -19 9 7 18 0 8 -7 12 14 9 -7 23 0 12 -20 12 31 11 -17 23 0" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 400" stroke-dashoffset="400">
+    <ns0:animate attributeName="stroke-dashoffset" values="400;0;-400" dur="6s" repeatCount="indefinite" />
+  </path>
+  <circle cx="1034" cy="158" r="4" fill="#30d158">
+    <ns0:animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="1048" y="161" fill="#d6d6da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">CACHED  ·  32 commits / 30d</text>
+  <text x="1048" y="190" fill="#a8a8ae" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Last activity 08 Dec 2026</text>
+  <rect x="18" y="240" width="1164" height="91" rx="18" fill="#161618" stroke="#ffffff" stroke-opacity="0.10" />
+  <rect x="18" y="245" width="5" height="81" rx="2.5" fill="#2997ff" />
+  <rect x="18" y="245" width="5" height="15" rx="2.5" fill="#ffffff" opacity="0">
+    <animate attributeName="y" values="245;311;245" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+  <text x="42" y="267" fill="#2997ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">S3</text>
+  <text x="91" y="269" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" font-weight="700">Linux &amp; Computer Networks</text>
+  <text x="91" y="297" fill="#a8a8ae" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Linux · TCP/IP · DNS · routing · operating systems</text>
+  <path d="M 650 289 l 24 0 8 -12 12 24 11 -19 9 7 18 0 8 -7 12 14 9 -7 23 0 12 -20 12 31 11 -17 23 0" fill="none" stroke="#2997ff" stroke-width="2" stroke-opacity="0.68" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="400" stroke-dashoffset="0" />
+  <path d="M 650 289 l 24 0 8 -12 12 24 11 -19 9 7 18 0 8 -7 12 14 9 -7 23 0 12 -20 12 31 11 -17 23 0" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 400" stroke-dashoffset="400">
+    <ns0:animate attributeName="stroke-dashoffset" values="400;0;-400" dur="7s" repeatCount="indefinite" />
+  </path>
+  <circle cx="1034" cy="266" r="4" fill="#30d158">
+    <ns0:animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="1048" y="269" fill="#d6d6da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">CACHED  ·  10 commits / 30d</text>
+  <text x="1048" y="298" fill="#a8a8ae" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Last activity 14 Nov 2026</text>
+</svg>

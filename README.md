@@ -28,6 +28,18 @@
 <br>
 <br>
 
+<a name="learning-sectors"></a>
+<img src="assets/titles/learning.svg" alt="Learning sectors" width="100%">
+
+<img src="assets/learning-sectors.svg" alt="Live GitHub telemetry for C++ and algorithms, backend engineering, and Linux and computer networks" width="100%">
+
+<p><b>S1 · C++ &amp; Algorithms:</b> <a href="https://github.com/Doosi41/olymp">olymp</a> · <a href="https://github.com/Doosi41/prepare_to_intrview">prepare_to_intrview</a><br>
+<b>S2 · Backend Engineering:</b> <a href="https://github.com/Doosi41/hh_parser">hh_parser</a> · <a href="https://github.com/Doosi41/gb-ansar">gb-ansar</a> · <a href="https://github.com/Doosi41/ai_office">ai_office</a> · <a href="https://github.com/Doosi41/ansar_os">ansar_os</a> · <a href="https://github.com/Doosi41/lalafo-parser">lalafo-parser</a><br>
+<b>S3 · Linux &amp; Computer Networks:</b> <a href="https://github.com/Doosi41/network">network</a> · <a href="https://github.com/Doosi41/yozhik-os">yozhik-os</a> · <a href="https://github.com/Doosi41/kali_linux">kali_linux</a></p>
+
+<br>
+<br>
+
 <img src="assets/titles/stack.svg" alt="Stack" width="100%">
 
 <img src="assets/stack.svg" alt="Main stack: C++, Python, Django, FastAPI. Also: aiogram, PostgreSQL, MongoDB, SQLite, Pydantic, Gemini, OpenAI API, OpenRouter, JavaScript, TypeScript, HTML, CSS, React Native, Expo, Git, GitHub, Vercel, DigitalOcean, Gunicorn, Actions" width="100%">

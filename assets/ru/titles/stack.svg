@@ -3,4 +3,10 @@
 <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <text x="2" y="62" font-size="54" font-weight="700" letter-spacing="-1.2" fill="url(#ai)">Стек</text><text x="3" y="104" font-size="25" font-weight="500" fill="#8e8e93">Языки, фреймворки и инструменты, с которыми я работаю.</text>
 </g>
+
+<!-- profile motion begin -->
+<circle r="1.8" fill="#8e8e93" opacity="0.24" aria-hidden="true"><animateMotion path="M 8 121 H 1192" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0.08;0.32;0.08" dur="2.8s" repeatCount="indefinite"/>
+</circle>
+<!-- profile motion end -->
 </svg>

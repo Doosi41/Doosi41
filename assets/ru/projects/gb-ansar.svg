@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="gb-ansar — ИИ-каталог товаров для склада Ansar Home">
+<svg data-generated-profile="true" xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="gb-ansar — ИИ-каталог товаров для склада Ansar Home">
 <defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161618"/><stop offset="1" stop-color="#000000"/></linearGradient><linearGradient id="ic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a66ddb"/><stop offset="1" stop-color="#7c3bb7"/></linearGradient></defs>
 <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="6.5" width="1199" height="137" rx="28" fill="url(#tile)" stroke="#ffffff" stroke-opacity="0.1"/><rect x="24" y="27" width="96" height="96" rx="21.6" fill="url(#ic)"/><rect x="24.5" y="27.5" width="95" height="95" rx="21.6" fill="none" stroke="#ffffff" stroke-opacity="0.16"/><path transform="translate(46.08 49.08) scale(2.1600)" d="M7 7V6a5 5 0 0 1 10 0v1h3.2l-1 15H4.8l-1-15zm2 0h6V6a3 3 0 0 0-6 0z" fill="#ffffff"/><text x="146" y="58" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#f5f5f7">gb-ansar</text><text x="146" y="92" font-size="22" font-weight="500" fill="#c7c7cc">ИИ-каталог товаров для склада Ansar Home</text><text x="146" y="123" font-size="18" font-weight="600" fill="#64d2ff">FastAPI · MongoDB · Expo · aiogram · Gemini via OpenRouter</text><path d="M1158 62l13 13-13 13" fill="none" stroke="#636366" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- profile telemetry begin -->
+<g data-generated-profile="true" aria-hidden="true">
+<rect x="8" y="27" width="4" height="96" rx="2" fill="#a66ddb" opacity="0.88"/>
+<rect x="8" y="27" width="4" height="18" rx="2" fill="#ffffff" opacity="0">
+  <animate attributeName="y" values="27;105;27" dur="3.2s" data-project="gb-ansar" begin="0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0.82;0" dur="3.2s" data-project="gb-ansar" begin="0s" repeatCount="indefinite"/>
+</rect>
+<text x="1090" y="42" fill="#a66ddb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800" text-anchor="end">P02</text>
+<text x="146" y="140" fill="#a8a8ae" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">ДАННЫЕ ИЗ КЭША · TypeScript, Python, JavaScript · ★ 1 · Форки 0 · Открытые PR 0 · Обновлён 19 ноя 2026</text>
+</g>
+<!-- profile telemetry end -->
 </g>
 </svg>
