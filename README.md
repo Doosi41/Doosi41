@@ -67,7 +67,7 @@
 <img src="assets/titles/contact.svg" alt="Contact" width="100%">
 
 <p>
-<a href="mailto:altaiabdurahim07@gmail.com"><img src="assets/contact/email.svg" alt="Email: altaiabdurahim07@gmail.com" width="49.5%"></a><a href="https://t.me/dusi84"><img src="assets/contact/telegram.svg" alt="Telegram: @al_tarazii" width="49.5%"></a><br>
+<a href="mailto:altaiabdurahim07@gmail.com"><img src="assets/contact/email.svg" alt="Email: altaiabdurahim07@gmail.com" width="49.5%"></a><a href="https://t.me/al_tarazii"><img src="assets/contact/telegram.svg" alt="Telegram: @al_tarazii" width="49.5%"></a><br>
 <a href="https://www.linkedin.com/in/abdurakhim-altai-216066339"><img src="assets/contact/linkedin.svg" alt="LinkedIn: Abdurakhim Altai" width="49.5%"></a><a href="https://codeforces.com/profile/solion"><img src="assets/contact/codeforces.svg" alt="Codeforces: solion" width="49.5%"></a>
 </p>
 
