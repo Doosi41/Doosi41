@@ -28,14 +28,6 @@
 <br>
 <br>
 
-<a name="learning-sectors"></a>
-<img src="assets/titles/learning.svg" alt="Learning sectors" width="100%">
-
-<img src="assets/learning-sectors.svg" alt="Live GitHub telemetry for C++ and algorithms, backend engineering, and Linux and computer networks" width="100%">
-
-<br>
-<br>
-
 <img src="assets/titles/stack.svg" alt="Stack" width="100%">
 
 <img src="assets/stack.svg" alt="Main stack: C++, Python, Django, FastAPI. Also: aiogram, PostgreSQL, MongoDB, SQLite, Pydantic, Gemini, OpenAI API, OpenRouter, JavaScript, TypeScript, HTML, CSS, React Native, Expo, Git, GitHub, Vercel, DigitalOcean, Gunicorn, Actions" width="100%">
