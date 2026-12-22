@@ -42,12 +42,6 @@
 <p align="center"><a href="https://Doosi41.github.io/Doosi41/"><b>Open the 3D view ›</b></a><br><sub>Turn it, zoom in and choose any dates</sub></p>
 
 <br>
-<br>
-
-<img src="assets/titles/focus.svg" alt="Right now" width="100%">
-
-<a href="https://github.com/Doosi41/olymp"><img src="assets/focus.svg" alt="Right now: competitive programming in C++ — solutions in olymp" width="100%"></a>
-<a href="https://github.com/Doosi41/network"><img src="assets/network.svg" alt="Right now: computer networks — notes and labs in network" width="100%"></a>
 
 <br>
 
